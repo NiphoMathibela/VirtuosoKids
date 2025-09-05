@@ -18,7 +18,7 @@ const Footer = () => {
               </div>
             </div>
             <p className="text-blue-100 leading-relaxed">
-              Nurturing young minds and helping every child discover their unique talents in Bronkhorstspruit, Gauteng.
+              Nurturing young minds and helping every child discover their unique talents in Johannesburg, Gauteng.
             </p>
             <div className="flex gap-4">
               <div className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors cursor-pointer">
@@ -65,7 +65,7 @@ const Footer = () => {
                 <MapPin className="w-5 h-5 text-yellow-400 mt-1" />
                 <div>
                   <p className="text-blue-100">123 Rainbow Street</p>
-                  <p className="text-blue-100">Bronkhorstspruit, Gauteng</p>
+                  <p className="text-blue-100">Johannesburg, Gauteng</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
@@ -93,7 +93,7 @@ const Footer = () => {
             © 2024 Virtuoso Kids Care & Preschool. All rights reserved.
           </p>
           <p className="text-blue-200 text-sm mt-4 md:mt-0">
-            Proudly serving Bronkhorstspruit families since 2019
+            Proudly serving Johannesburg families since 2019
           </p>
         </div>
       </div>

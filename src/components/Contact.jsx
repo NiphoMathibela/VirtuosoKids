@@ -63,7 +63,7 @@ const Contact = () => {
                     <h4 className="font-bold text-white mb-1">Address</h4>
                     <p className="text-blue-100">
                       123 Rainbow Street<br />
-                      Bronkhorstspruit, Gauteng 1020<br />
+                      Johannesburg, Gauteng 1020<br />
                       South Africa
                     </p>
                   </div>
@@ -222,12 +222,12 @@ const Contact = () => {
 
         {/* Map Placeholder */}
         <div className="mt-16 bg-white rounded-3xl p-8 shadow-xl">
-          <h3 className="text-2xl font-bold text-blue-900 mb-6 text-center">Find Us in Bronkhorstspruit</h3>
+          <h3 className="text-2xl font-bold text-blue-900 mb-6 text-center">Find Us in Johannesburg</h3>
           <div className="bg-gradient-to-br from-blue-100 to-purple-100 h-64 rounded-2xl flex items-center justify-center">
             <div className="text-center">
               <MapPin className="w-12 h-12 text-blue-600 mx-auto mb-4" />
               <p className="text-blue-900 font-semibold">Interactive Map</p>
-              <p className="text-blue-600 text-sm">123 Rainbow Street, Bronkhorstspruit, Gauteng</p>
+              <p className="text-blue-600 text-sm">123 Rainbow Street, Johannesburg, Gauteng</p>
             </div>
           </div>
         </div>

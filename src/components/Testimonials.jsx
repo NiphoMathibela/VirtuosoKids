@@ -5,28 +5,28 @@ const Testimonials = () => {
   const testimonials = [
     {
       name: 'Sarah Mitchell',
-      location: 'Bronkhorstspruit',
+      location: 'Johannesburg',
       text: 'Virtuoso has been a blessing for our family. The teachers are incredibly caring and professional. My daughter Emma has grown so much in confidence and loves going to school every day.',
       rating: 5,
       gradient: 'from-pink-400 to-rose-400'
     },
     {
       name: 'David and Lisa Chen',
-      location: 'Bronkhorstspruit',
+      location: 'Johannesburg',
       text: 'The Kids Hotel service saved us when we had a family emergency. The staff took such good care of our twins overnight, and they actually had a wonderful time! Truly professional.',
       rating: 5,
       gradient: 'from-blue-400 to-purple-400'
     },
     {
       name: 'Nomsa Mbeki',
-      location: 'Bronkhorstspruit',
+      location: 'Johannesburg',
       text: 'I love the curriculum-based approach at Virtuoso. My son is now reading at age 4 and is so well-prepared for Grade R. The qualified teachers make all the difference.',
       rating: 5,
       gradient: 'from-green-400 to-teal-400'
     },
     {
       name: 'James and Mary Johnson',
-      location: 'Bronkhorstspruit',
+      location: 'Johannesburg',
       text: 'The house call service is incredibly convenient. Having a qualified caregiver come to our home when needed gives us such peace of mind. The staff is reliable and wonderful with children.',
       rating: 5,
       gradient: 'from-orange-400 to-red-400'

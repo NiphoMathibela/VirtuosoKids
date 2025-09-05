@@ -10,7 +10,7 @@ const About = () => {
             About Virtuoso Kids Care & Preschool
           </h2>
           <p className="text-xl text-blue-700 max-w-3xl mx-auto leading-relaxed">
-            Located in the heart of Bronkhorstspruit, Gauteng, South Africa, we are dedicated to nurturing young virtuosos and helping every child discover their unique talents.
+            Located in the heart of Johannesburg, Gauteng, South Africa, we are dedicated to nurturing young virtuosos and helping every child discover their unique talents.
           </p>
         </div>
 
@@ -75,7 +75,7 @@ const About = () => {
               <Users className="w-8 h-8 text-white" />
             </div>
             <h4 className="text-xl font-bold text-blue-900 text-center mb-3">Community</h4>
-            <p className="text-gray-600 text-center">Building strong relationships with families and the Bronkhorstspruit community</p>
+            <p className="text-gray-600 text-center">Building strong relationships with families and the Johannesburg community</p>
           </div>
 
           <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:transform hover:-translate-y-2">

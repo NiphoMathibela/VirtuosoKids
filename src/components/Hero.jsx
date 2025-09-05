@@ -22,7 +22,7 @@ const Hero = () => {
             <span className="bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent"> Takes Flight</span>
           </h1>
           <p className="text-xl md:text-2xl mb-8 text-blue-100 leading-relaxed">
-            Nurturing young minds through quality care, curriculum-based learning, and endless possibilities in the heart of Bronkhorstspruit
+            Nurturing young minds through quality care, curriculum-based learning, and endless possibilities in the heart of Johannesburg
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
